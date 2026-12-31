@@ -1,7 +1,7 @@
 # 99acres Hyderabad — All Areas Insights (public)
 
 Checked 2026-12-31 IST, no login/payment/captcha bypass.
-Sources: 99acres Hyderabad overview public text fetch, and 99acres locality FAQ snippets indexed in public search. The Hyderabad plots listing page returned 403 to text fetch, so this is not a scrape of all 278 localities shown on overview; it covers 54 localities/areas with public plot insights found.
+Sources: 99acres Hyderabad overview public text fetch, and 99acres locality FAQ snippets indexed in public search. The Hyderabad plots listing page returned 403 to text fetch, so this is not a scrape of all 278 localities shown on overview; it covers 102 localities/areas after aggressive expansion 2026-12-31 with public plot insights found.
 
 ## City overview (99acres)
 - Overview: 3,860 societies, 278 localities (text fetch 2026-12-27 crawl; earlier browser check showed 3,867 societies)
@@ -14,13 +14,15 @@ Sources: 99acres Hyderabad overview public text fetch, and 99acres locality FAQ 
 - Transaction prices 1y (general property, earlier browser): Miyapur 884 txns ₹6,733 vs ₹7,850 listed; Narsingi 755 ₹9,139 vs ₹11,150; Bachupally 721 ₹3,794 vs ₹7,250; Gandimaisamma 700 ₹4,645 vs ₹5,300; Puppalaguda 696 ₹9,786 vs ₹11,700
 
 ## Locality plot insights
-See `99acres_all_areas.csv` — 54 rows: locality, zone, plot listings, avg ₹/sqft, avg ₹/sqyd, 1-year change %, listed price range.
+See `99acres_all_areas.csv` — 102 rows: locality, zone, plot listings, avg ₹/sqft, avg ₹/sqyd, 1-year change %, listed price range.
 
-Highest avg plot rates in this set: Kokapet ₹1,99,800/sqyd, Nallagandla ₹1,50,300, Kothapet ₹80,100, Nizampet ₹77,400, Tellapur ₹75,150.
-Lowest: Keesara ₹9,900, Amangal ₹10,350, Yacharam ₹12,150, Zaheerabad ₹12,600, Kamkole ₹13,050.
+Highest avg plot rates: Jubilee Hills ₹3,23,100/sqyd, Khajaguda ₹2,34,900, Rajarajeshwari Nagar ₹2,08,350, Kokapet ₹1,99,800, Masjid Banda ₹1,75,950, KPHB Phase 15 ₹1,74,600, Budvel ₹1,67,400, Nallagandla ₹1,50,300.
+Lowest (far/peripheral, verify): Narayankhed ₹1,800, Kodangal ₹8,100, Keesara/ECIL-Cherlapally ₹9,900, Amangal ₹10,350, Yadagirigutta ₹11,700, Bibinagar/Turkapally/Yacharam ₹12,150.
 
 ## Caveats
 - Asking/listing averages from 99acres, not registered sale prices or government market values.
 - Some locality FAQs mix general property trend with plot average; 1y change is as stated in FAQ snippet.
 - Pocharam/Uppal rows have listing count only; average not in public snippet found.
 - Verify survey number, title, RERA, HMDA/DTCP approval, prohibited 22-A and market value before purchase.
+
+- Expansion notes: Madhapur/Miyapur/Nagole/Pocharam/Uppal count-only; Habsiguda general-property avg; Chevella/Shabad/Moinabad identical grouped avg; Balanagar/ECIL/Tarnaka anomalies flagged in CSV source column. Still not all 278 overview localities: many inner localities have no public 99acres plot-FAQ average (flat/villa only) and listing page blocks text fetch; no login/captcha bypass used.
